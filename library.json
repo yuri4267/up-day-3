@@ -1,0 +1,30 @@
+[
+    {
+        "type": "book",
+        "title": "banana",
+        "year": 2000,
+        "author": "dayn",
+        "is_borrowed": false
+    },
+    {
+        "type": "book",
+        "title": "qwerty",
+        "year": 1777,
+        "author": "ttty",
+        "is_borrowed": false
+    },
+    {
+        "type": "magazine",
+        "title": "qqqqqqq",
+        "year": 2001,
+        "number": 67,
+        "is_borrowed": false
+    },
+    {
+        "type": "dvd",
+        "title": "tetete",
+        "year": 1666,
+        "duration": 61,
+        "is_borrowed": false
+    }
+]
